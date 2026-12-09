@@ -9,9 +9,9 @@ import { join } from "node:path";
 
 // The verdict, told from the sofa: my human hustles for a promotion,
 // covers rent for the flat I actually rule, and scrolls hoping strangers
-// will adore him, while I am adored at home for doing almost nothing.
+// will adore him, while I am adored at home for doing almost nothing at all.
 const REVIEW =
-  "He chases promotions, pays rent for my sunny window, and begs strangers online for love — I nap 16 hours, own the sofa, and get fed for existing; who chose poorly here?";
+  "He chases promotions, pays rent for my sunny window, and begs strangers online for love — I nap sixteen hours, own the sofa, and get fed for existing; who chose poorly here?";
 
 const charCount = [...REVIEW].length;
 if (charCount < 1 || charCount > 199 || REVIEW.includes("\n") || /https?:\/\//.test(REVIEW)) {
